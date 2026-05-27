@@ -6,6 +6,7 @@ if ($_SERVER['REQUEST_METHOD'] == "POST") {
         $event = new eventController;
 
         if (isset($_POST["btnCreateEvent"])) {
+            
 
             echo "<p>Create event button clicked</p>";
             $event->createEvent();
